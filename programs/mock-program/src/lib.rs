@@ -38,7 +38,6 @@ pub mod mock_program {
         ctx: Context<Initialize>,
         enum_member: MockEnum,
         some_bytes: [u8; 20],
-        dummy_u64: u64,
     ) -> Result<()> {
         ctx.accounts.init(enum_member, some_bytes)
     }
